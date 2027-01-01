@@ -212,7 +212,7 @@ var App = function () {
 
 			// Find whether or not the requested command exists
 			var cmd = null;
-			var userInputCommand = argv._[0];
+			var userInputCommand = typeof argv._[0] === "string" ? argv._[0] : "";
 			for (var name in this.commands) {
 				var command = this.commands[name];
 
